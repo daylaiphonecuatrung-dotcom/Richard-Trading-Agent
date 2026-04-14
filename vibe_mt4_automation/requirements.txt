@@ -1,0 +1,6 @@
+aiogram==3.15.0
+pydantic==2.9.2
+pyzmq==26.2.0
+python-dotenv==1.0.1
+# Vibe-Trading AI requires its own dependencies if imported or installed:
+# vibe-trading-ai  # Uncomment this to install Vibe-Trading via pip
